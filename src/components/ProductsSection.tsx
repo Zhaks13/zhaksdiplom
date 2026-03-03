@@ -68,7 +68,7 @@ export default function ProductsSection() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
                     {products.map(product => (
                         <div key={product.id} className="group cursor-pointer">
-                            <div className="h-80 md:h-96 w-full bg-stone-900 rounded-2xl overflow-hidden relative mb-6 border border-border">
+                            <div className="h-80 md:h-96 w-full bg-secondary rounded-2xl overflow-hidden relative mb-6 border border-border">
                                 {/* Изображение (пока заглушка через CSS, но прописан URL) */}
                                 <div
                                     className="absolute inset-0 bg-cover bg-center opacity-80 group-hover:opacity-100 transition-opacity duration-500 group-hover:scale-105 transform"
@@ -90,7 +90,7 @@ export default function ProductsSection() {
                                 </div>
                                 <button
                                     onClick={() => openModal(product)}
-                                    className="bg-primary text-background font-bold px-8 py-4 uppercase tracking-widest text-sm hover:scale-105 active:scale-95 transition-all w-full sm:w-auto text-center"
+                                    className="relative text-foreground hover:text-primary px-6 py-3 font-medium uppercase tracking-widest transition-colors duration-300 border-b border-foreground/20 hover:border-primary w-full sm:w-auto text-center"
                                 >
                                     {t.hero.ctaSecondary}
                                 </button>
@@ -118,7 +118,7 @@ export default function ProductsSection() {
                             onClick={(e) => e.stopPropagation()}
                         >
                             {/* Левая часть: Зона 3D */}
-                            <div className="w-full lg:w-[60%] h-1/2 lg:h-full bg-stone-900 relative flex items-center justify-center overflow-hidden">
+                            <div className="w-full lg:w-[60%] h-1/2 lg:h-full bg-secondary relative flex items-center justify-center overflow-hidden">
                                 {/* В модальном окне инженерная сетка удалена для премиум-минимализма */}
 
                                 <span className="text-stone-500 font-mono tracking-widest text-sm relative z-10 border border-stone-800 bg-stone-950/50 px-6 py-3 rounded-full backdrop-blur-sm">
@@ -127,7 +127,7 @@ export default function ProductsSection() {
 
                                 <button
                                     onClick={() => setSelectedProduct(null)}
-                                    className="absolute top-6 left-6 z-20 w-12 h-12 bg-background/10 hover:bg-background/20 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-colors"
+                                    className="absolute top-6 left-6 z-20 w-12 h-12 bg-background/50 hover:bg-background/80 border border-border/50 backdrop-blur-md rounded-full flex items-center justify-center text-foreground transition-colors"
                                 >
                                     <X size={24} />
                                 </button>
@@ -208,7 +208,7 @@ export default function ProductsSection() {
                                         </div>
                                     </div>
 
-                                    <button className="w-full bg-primary hover:bg-primary/90 text-background font-bold text-lg py-5 rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/20 active:translate-y-0 uppercase tracking-widest shadow-lg shadow-primary/10">
+                                    <button className="w-full relative text-foreground hover:text-primary py-5 font-medium text-lg uppercase tracking-widest transition-colors duration-300 border border-border hover:border-primary rounded-none bg-background">
                                         {t.header.cta}
                                     </button>
                                 </div>

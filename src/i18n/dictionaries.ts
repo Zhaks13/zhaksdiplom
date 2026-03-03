@@ -2,14 +2,14 @@ export const dictionaries = {
     RU: {
         header: {
             brand: "СТОЛЯРНЫЙ ДВОР",
-            subtitle: "[ EST. 2004 // ASTANA ]",
+            subtitle: "EST. 2004 // ASTANA",
             nav: {
                 flagships: "ФЛАГМАНЫ",
                 custom: "АТЕЛЬЕ",
                 philosophy: "ФИЛОСОФИЯ",
                 contacts: "КОНТАКТЫ",
             },
-            cta: "[ ЗАКАЗАТЬ ]"
+            cta: "ЗАКАЗАТЬ"
         },
         hero: {
             badge: "АСТАНА • ЭСТ. 2004",
@@ -18,7 +18,7 @@ export const dictionaries = {
             description: "Создаем вневременные предметы интерьера",
             descriptionHighlight: "ручной работы",
             descriptionEnd: "для тех, кто ценит подлинность и характер натурального массива.",
-            ctaPrimary: "[ ОБСУДИТЬ ПРОЕКТ ]",
+            ctaPrimary: "ОБСУДИТЬ ПРОЕКТ",
             ctaSecondary: "СМОТРЕТЬ РАБОТЫ —"
         },
         philosophy: {
@@ -104,7 +104,7 @@ export const dictionaries = {
             titleHighlight: "нечто особенное?",
             desc: "Оставьте заявку, и мы свяжемся с вами для обсуждения вашего проекта. Первичная консультация и создание эскиза — бесплатно.",
             placeholder: "Ваш телефон или мессенджер",
-            button: "[ ОТПРАВИТЬ ЗАЯВКУ ]"
+            button: "ОТПРАВИТЬ ЗАЯВКУ"
         },
         footer: {
             brand: "СТОЛЯРНЫЙ ДВОР",
@@ -118,14 +118,14 @@ export const dictionaries = {
     KK: {
         header: {
             brand: "АҒАШ АУЛАСЫ",
-            subtitle: "[ EST. 2004 // ASTANA ]",
+            subtitle: "EST. 2004 // ASTANA",
             nav: {
                 flagships: "ФЛАГМАНДАР",
                 custom: "АТЕЛЬЕ",
                 philosophy: "ФИЛОСОФИЯ",
                 contacts: "БАЙЛАНЫС",
             },
-            cta: "[ ТАПСЫРЫС БЕРУ ]"
+            cta: "ТАПСЫРЫС БЕРУ"
         },
         hero: {
             badge: "АСТАНА • ЭСТ. 2004",
@@ -134,7 +134,7 @@ export const dictionaries = {
             description: "Табиғи массивтің шынайылығы мен сипатын бағалайтындар үшін",
             descriptionHighlight: "қолдан жасалған",
             descriptionEnd: "уақыттан тыс интерьер заттарын жасаймыз.",
-            ctaPrimary: "[ ЖОБАНЫ ТАЛҚЫЛАУ ]",
+            ctaPrimary: "ЖОБАНЫ ТАЛҚЫЛАУ",
             ctaSecondary: "ЖҰМЫСТАРДЫ КӨРУ —"
         },
         philosophy: {
@@ -220,7 +220,7 @@ export const dictionaries = {
             titleHighlight: "дайынсыз ба?",
             desc: "Өтініш қалдырыңыз, біз сіздің жобаңызды талқылау үшін сізбен байланысамыз. Бастапқы кеңес беру және эскизді жасау — тегін.",
             placeholder: "Сіздің телефоныңыз немесе мессенджеріңіз",
-            button: "[ ӨТІНІШ ЖІБЕРУ ]"
+            button: "ӨТІНІШ ЖІБЕРУ"
         },
         footer: {
             brand: "АҒАШ АУЛАСЫ",
@@ -234,14 +234,14 @@ export const dictionaries = {
     EN: {
         header: {
             brand: "WOOD YARD",
-            subtitle: "[ EST. 2004 // ASTANA ]",
+            subtitle: "EST. 2004 // ASTANA",
             nav: {
                 flagships: "FLAGSHIPS",
                 custom: "ATELIER",
                 philosophy: "PHILOSOPHY",
                 contacts: "CONTACTS",
             },
-            cta: "[ ORDER ]"
+            cta: "ORDER"
         },
         hero: {
             badge: "ASTANA • EST. 2004",
@@ -250,7 +250,7 @@ export const dictionaries = {
             description: "We create timeless",
             descriptionHighlight: "handmade",
             descriptionEnd: "interior items for those who appreciate the authenticity and character of solid wood.",
-            ctaPrimary: "[ DISCUSS PROJECT ]",
+            ctaPrimary: "DISCUSS PROJECT",
             ctaSecondary: "VIEW WORKS —"
         },
         philosophy: {
@@ -336,7 +336,7 @@ export const dictionaries = {
             titleHighlight: "something special?",
             desc: "Leave a request and we will contact you to discuss your project. Initial consultation and sketch creation are free.",
             placeholder: "Your phone or messenger",
-            button: "[ SEND REQUEST ]"
+            button: "SEND REQUEST"
         },
         footer: {
             brand: "WOOD YARD",

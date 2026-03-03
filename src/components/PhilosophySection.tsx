@@ -63,8 +63,8 @@ export default function PhilosophySection() {
                     className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16"
                 >
                     <div className="flex flex-col items-center text-center group">
-                        <div className="w-20 h-20 mb-8 rounded-full border-2 border-primary/20 flex items-center justify-center bg-secondary/50 group-hover:bg-primary group-hover:border-primary transition-all duration-500">
-                            <DraftingCompass className="w-10 h-10 text-primary group-hover:text-background transition-colors duration-500" strokeWidth={1.5} />
+                        <div className="w-20 h-20 mb-8 rounded-full border border-border flex items-center justify-center bg-transparent group-hover:bg-primary/5 transition-all duration-500">
+                            <DraftingCompass className="w-10 h-10 text-primary transition-colors duration-500" strokeWidth={1} />
                         </div>
                         <h3 className="text-xl md:text-2xl font-bold uppercase tracking-wider mb-4 text-foreground">
                             {t.services.flagships.title}
@@ -74,8 +74,8 @@ export default function PhilosophySection() {
                         </p>
                     </div>
                     <div className="flex flex-col items-center text-center group">
-                        <div className="w-20 h-20 mb-8 rounded-full border-2 border-primary/20 flex items-center justify-center bg-secondary/50 group-hover:bg-primary group-hover:border-primary transition-all duration-500">
-                            <Microscope className="w-10 h-10 text-primary group-hover:text-background transition-colors duration-500" strokeWidth={1.5} />
+                        <div className="w-20 h-20 mb-8 rounded-full border border-border flex items-center justify-center bg-transparent group-hover:bg-primary/5 transition-all duration-500">
+                            <Microscope className="w-10 h-10 text-primary transition-colors duration-500" strokeWidth={1} />
                         </div>
                         <h3 className="text-xl md:text-2xl font-bold uppercase tracking-wider mb-4 text-foreground">
                             {t.services.custom.title}
@@ -85,8 +85,8 @@ export default function PhilosophySection() {
                         </p>
                     </div>
                     <div className="flex flex-col items-center text-center group">
-                        <div className="w-20 h-20 mb-8 rounded-full border-2 border-primary/20 flex items-center justify-center bg-secondary/50 group-hover:bg-primary group-hover:border-primary transition-all duration-500">
-                            <Zap className="w-10 h-10 text-primary group-hover:text-background transition-colors duration-500" strokeWidth={1.5} />
+                        <div className="w-20 h-20 mb-8 rounded-full border border-border flex items-center justify-center bg-transparent group-hover:bg-primary/5 transition-all duration-500">
+                            <Zap className="w-10 h-10 text-primary transition-colors duration-500" strokeWidth={1} />
                         </div>
                         <h3 className="text-xl md:text-2xl font-bold uppercase tracking-wider mb-4 text-foreground">
                             {t.philosophy.stats.experience_label}

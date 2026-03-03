@@ -27,7 +27,7 @@ export default function Header() {
                         <div className="text-xl md:text-2xl font-black tracking-wide text-foreground uppercase leading-none">
                             {t.header.brand}
                         </div>
-                        <div className="font-mono text-[10px] text-stone-500 tracking-widest uppercase mt-1">
+                        <div className="font-mono text-[10px] text-stone-500 tracking-[0.2em] uppercase mt-1">
                             {t.header.subtitle}
                         </div>
                     </div>
@@ -63,7 +63,7 @@ export default function Header() {
                 <div className="flex items-center gap-3 md:gap-4">
                     <Link
                         href="#products"
-                        className="hidden md:inline-flex border border-primary text-primary px-4 py-1.5 text-xs font-mono tracking-widest hover:bg-primary hover:text-background transition-all duration-300"
+                        className="hidden md:inline-flex text-primary px-4 py-1.5 text-xs tracking-widest uppercase hover:underline underline-offset-4 transition-all duration-300"
                     >
                         {t.header.cta}
                     </Link>

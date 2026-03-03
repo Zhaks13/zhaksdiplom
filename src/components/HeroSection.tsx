@@ -26,16 +26,16 @@ export default function HeroSection() {
 
 
             {/* Технические детали (Углы) */}
-            <div className="absolute top-6 left-6 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+            <div className="absolute top-6 left-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
                 {t.hero.badge}
             </div>
-            <div className="absolute top-6 right-6 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+            <div className="absolute top-6 right-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
                 LAT: 51.1694° N / LON: 71.4491° E
             </div>
-            <div className="absolute bottom-6 left-6 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+            <div className="absolute bottom-6 left-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
                 HUMIDITY: 8-10% // PREMIUM SOLID WOOD
             </div>
-            <div className="absolute bottom-6 right-6 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+            <div className="absolute bottom-6 right-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
                 SCROLL TO EXPLORE ↓
             </div>
 
@@ -69,7 +69,7 @@ export default function HeroSection() {
                     </motion.div>
 
                     <motion.div variants={item}>
-                        <button className="bg-transparent border-2 border-primary text-foreground hover:bg-primary hover:text-background px-10 py-5 w-full sm:w-auto font-bold uppercase tracking-widest rounded-none transition-all duration-300 transform">
+                        <button className="relative text-foreground hover:text-primary px-8 py-4 sm:px-12 w-full sm:w-auto font-medium uppercase tracking-widest transition-colors duration-300 border-b border-foreground/20 hover:border-primary">
                             {t.hero.ctaPrimary}
                         </button>
                     </motion.div>

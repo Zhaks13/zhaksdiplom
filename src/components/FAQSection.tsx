@@ -30,7 +30,7 @@ export default function FAQSection() {
                     </h2>
                 </motion.div>
 
-                <div className="flex flex-col border-t border-stone-800/20 dark:border-stone-800">
+                <div className="flex flex-col border-t border-border">
                     {faqs.map((faq, index) => {
                         const isOpen = openIndex === index;
                         return (
@@ -40,7 +40,7 @@ export default function FAQSection() {
                                 whileInView={{ opacity: 1 }}
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                                className="border-b border-stone-800/20 dark:border-stone-800 overflow-hidden"
+                                className="border-b border-border overflow-hidden"
                             >
                                 <button
                                     onClick={() => toggleOpen(index)}

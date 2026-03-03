@@ -78,8 +78,8 @@ export default function ProcessSection() {
                                 variants={item}
                                 className="flex flex-col relative group"
                             >
-                                <div className="w-14 h-14 mb-8 rounded-full border-2 border-border flex items-center justify-center bg-background group-hover:bg-primary group-hover:border-primary transition-all duration-500 mx-auto lg:mx-0">
-                                    <Icon className="w-6 h-6 text-primary group-hover:text-background transition-colors duration-500" strokeWidth={1.5} />
+                                <div className="w-14 h-14 mb-8 rounded-full border border-border flex items-center justify-center bg-transparent group-hover:bg-primary/5 transition-all duration-500 mx-auto lg:mx-0">
+                                    <Icon className="w-6 h-6 text-primary transition-colors duration-500" strokeWidth={1} />
                                 </div>
                                 <div className="text-center lg:text-left">
                                     <h3 className="text-xl md:text-xl font-bold uppercase tracking-widest mb-4 text-foreground">

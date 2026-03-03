@@ -16,7 +16,7 @@ export default function FounderSection() {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="col-span-1 lg:col-span-5 relative"
                 >
-                    <div className="aspect-[3/4] relative overflow-hidden rounded-2xl border border-border shadow-2xl">
+                    <div className="aspect-[3/4] relative overflow-hidden rounded-2xl border border-border shadow-lg">
                         {/* Изображение основателя (через CSS bg для простоты, grayscale) */}
                         <div
                             className="absolute inset-0 bg-cover bg-center grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105"
@@ -32,8 +32,8 @@ export default function FounderSection() {
                     </div>
 
                     {/* Декоративный элемент сзади */}
-                    <div className="absolute -top-6 -left-6 w-32 h-32 border-l-2 border-t-2 border-primary/30 rounded-tl-3xl -z-10"></div>
-                    <div className="absolute -bottom-6 -right-6 w-32 h-32 border-r-2 border-b-2 border-primary/30 rounded-br-3xl -z-10"></div>
+                    <div className="absolute -top-6 -left-6 w-32 h-32 border-l border-t border-primary/20 rounded-tl-3xl -z-10"></div>
+                    <div className="absolute -bottom-6 -right-6 w-32 h-32 border-r border-b border-primary/20 rounded-br-3xl -z-10"></div>
                 </motion.div>
 
                 {/* Правая часть: Текст */}
@@ -65,8 +65,8 @@ export default function FounderSection() {
                     <div className="mt-12 flex items-center gap-6">
                         <div className="w-16 h-px bg-primary/50"></div>
                         <div className="flex flex-col">
-                            {/* Имитация рукописного шрифта через курсив и кастомный serif (или просто italic) */}
-                            <span className="font-serif italic text-3xl text-foreground mb-1 tracking-wider opacity-90">
+                            {/* Имитация подписи без serif */}
+                            <span className="italic text-2xl text-foreground mb-1 tracking-wider opacity-90 font-light">
                                 А. Мастер
                             </span>
                             <span className="text-xs uppercase tracking-widest text-stone-500 font-bold">

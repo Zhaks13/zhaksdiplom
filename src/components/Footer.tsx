@@ -7,7 +7,7 @@ import { useI18n } from "@/i18n/I18nProvider";
 export default function Footer() {
     const { t } = useI18n();
     return (
-        <footer className="bg-background text-stone-300 py-32 lg:py-48 px-6 border-t border-stone-800 transition-colors duration-500">
+        <footer className="bg-background text-foreground py-32 lg:py-48 px-6 border-t border-border transition-colors duration-500">
             <div className="max-w-7xl mx-auto w-full">
 
                 {/* Основная сетка подвала */}
@@ -15,7 +15,7 @@ export default function Footer() {
 
                     {/* Колонка 1: Брендинг */}
                     <div className="flex flex-col">
-                        <div className="text-2xl font-black tracking-wide text-white uppercase leading-none mb-4">
+                        <div className="text-2xl font-black tracking-wide text-foreground uppercase leading-none mb-4">
                             {t.footer.brand}
                         </div>
                         <p className="text-stone-500 text-sm leading-relaxed max-w-xs">
@@ -25,7 +25,7 @@ export default function Footer() {
 
                     {/* Колонка 2: Навигация */}
                     <div className="flex flex-col">
-                        <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-6">
+                        <h4 className="text-foreground font-bold uppercase tracking-widest text-sm mb-6">
                             {t.footer.navTitle}
                         </h4>
                         <ul className="flex flex-col gap-4 text-sm font-medium">
@@ -54,7 +54,7 @@ export default function Footer() {
 
                     {/* Колонка 3: Контакты */}
                     <div className="flex flex-col space-y-4 text-sm">
-                        <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-2">
+                        <h4 className="text-foreground font-bold uppercase tracking-widest text-sm mb-2">
                             {t.footer.contactsTitle}
                         </h4>
                         <div className="flex items-start gap-3">
@@ -81,14 +81,14 @@ export default function Footer() {
 
                     {/* Колонка 4: Соцсети */}
                     <div className="flex flex-col">
-                        <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-6">
+                        <h4 className="text-foreground font-bold uppercase tracking-widest text-sm mb-6">
                             {t.footer.socialTitle}
                         </h4>
                         <div className="flex gap-4">
-                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-stone-800 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-white transition-all">
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-border flex items-center justify-center hover:bg-primary/5 hover:border-primary hover:text-primary transition-all">
                                 <Instagram className="w-5 h-5" />
                             </a>
-                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-stone-800 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-white transition-all font-bold">
+                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-border flex items-center justify-center hover:bg-primary/5 hover:border-primary hover:text-primary transition-all font-bold">
                                 TT
                             </a>
                         </div>
@@ -97,7 +97,7 @@ export default function Footer() {
                 </div>
 
                 {/* Нижняя часть (Копирайт) */}
-                <div className="pt-8 border-t border-stone-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone-600">
+                <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone-500">
                     <p>
                         {t.footer.rights}
                     </p>
