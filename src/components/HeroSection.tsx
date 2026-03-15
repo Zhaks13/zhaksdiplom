@@ -22,21 +22,27 @@ export default function HeroSection() {
     };
 
     return (
-        <section className="relative w-full min-h-[calc(100vh-88px)] flex flex-col justify-center items-center overflow-hidden bg-background text-foreground transition-colors duration-500">
+        <section className="gradient-hero relative w-full min-h-[calc(100vh-88px)] flex flex-col justify-center items-center overflow-hidden bg-background text-foreground transition-colors duration-500">
 
+
+            {/* Декоративные метки (крестики) */}
+            <div className="absolute top-4 left-4 w-4 h-4 flex items-center justify-center opacity-50 z-20 hidden md:flex"><div className="w-full h-px bg-primary absolute"></div><div className="h-full w-px bg-primary absolute"></div></div>
+            <div className="absolute top-4 right-4 w-4 h-4 flex items-center justify-center opacity-50 z-20 hidden md:flex"><div className="w-full h-px bg-primary absolute"></div><div className="h-full w-px bg-primary absolute"></div></div>
+            <div className="absolute bottom-4 left-4 w-4 h-4 flex items-center justify-center opacity-50 z-20 hidden md:flex"><div className="w-full h-px bg-primary absolute"></div><div className="h-full w-px bg-primary absolute"></div></div>
+            <div className="absolute bottom-4 right-4 w-4 h-4 flex items-center justify-center opacity-50 z-20 hidden md:flex"><div className="w-full h-px bg-primary absolute"></div><div className="h-full w-px bg-primary absolute"></div></div>
 
             {/* Технические детали (Углы) */}
-            <div className="absolute top-6 left-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+            <div className="absolute top-6 left-12 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
                 {t.hero.badge}
             </div>
-            <div className="absolute top-6 right-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
-                LAT: 51.1694° N / LON: 71.4491° E
+            <div className="absolute top-6 right-12 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+                {t.hero.badgeTopRight}
             </div>
-            <div className="absolute bottom-6 left-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
-                HUMIDITY: 8-10% // PREMIUM SOLID WOOD
+            <div className="absolute bottom-6 left-12 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+                {t.hero.badgeBottomLeft}
             </div>
-            <div className="absolute bottom-6 right-6 text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
-                SCROLL TO EXPLORE ↓
+            <div className="absolute bottom-6 right-12 font-mono text-xs text-stone-500 uppercase tracking-widest z-10 hidden md:block">
+                {t.hero.badgeBottomRight}
             </div>
 
             {/* Главная Типографика (По центру) */}
@@ -49,11 +55,11 @@ export default function HeroSection() {
                 >
                     <motion.div variants={item} className="mb-6">
                         <span className="text-primary text-xs md:text-sm font-bold tracking-[0.3em] uppercase block">
-                            ИНЖЕНЕРНЫЙ ПОДХОД К ДЕРЕВУ
+                            {t.hero.badgeTopLeft}
                         </span>
                     </motion.div>
 
-                    <motion.h1 className="text-6xl md:text-7xl lg:text-9xl font-black uppercase tracking-normal text-foreground leading-none mb-8 flex flex-col items-center gap-2">
+                    <motion.h1 className="text-6xl md:text-7xl lg:text-9xl font-light uppercase tracking-normal text-foreground leading-none mb-8 flex flex-col items-center gap-2">
                         <motion.div variants={item}>
                             <span className="block">{t.hero.title1}</span>
                         </motion.div>
@@ -69,7 +75,7 @@ export default function HeroSection() {
                     </motion.div>
 
                     <motion.div variants={item}>
-                        <button className="relative text-foreground hover:text-primary px-8 py-4 sm:px-12 w-full sm:w-auto font-medium uppercase tracking-widest transition-colors duration-300 border-b border-foreground/20 hover:border-primary">
+                        <button className="bg-transparent border border-primary text-primary hover:bg-primary hover:text-background px-10 py-4 w-full sm:w-auto font-mono uppercase tracking-widest transition-all duration-300">
                             {t.hero.ctaPrimary}
                         </button>
                     </motion.div>

@@ -9,7 +9,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
             attribute="class"
             defaultTheme="dark"
             enableSystem={false}
-            value={{ light: 'light', dark: 'dark' }}
+            value={{ light: 'light', dark: 'dark', brand: 'brand' }}
         >
             {children}
         </NextThemesProvider>

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Instagram, MapPin, Phone, Mail, Clock } from "lucide-react";
+import { Instagram, MapPin, Phone, Mail, Clock, MessageSquare } from "lucide-react";
 import { useI18n } from "@/i18n/I18nProvider";
 
 export default function Footer() {
@@ -15,7 +15,7 @@ export default function Footer() {
 
                     {/* Колонка 1: Брендинг */}
                     <div className="flex flex-col">
-                        <div className="text-2xl font-black tracking-wide text-foreground uppercase leading-none mb-4">
+                        <div className="text-2xl font-mono font-bold tracking-tight text-primary uppercase leading-none mb-4 border border-primary px-3 py-1 w-max">
                             {t.footer.brand}
                         </div>
                         <p className="text-stone-500 text-sm leading-relaxed max-w-xs">
@@ -25,18 +25,13 @@ export default function Footer() {
 
                     {/* Колонка 2: Навигация */}
                     <div className="flex flex-col">
-                        <h4 className="text-foreground font-bold uppercase tracking-widest text-sm mb-6">
+                        <h4 className="text-foreground font-mono font-bold uppercase tracking-widest text-sm mb-6 border-b border-border pb-2">
                             {t.footer.navTitle}
                         </h4>
                         <ul className="flex flex-col gap-4 text-sm font-medium">
                             <li>
-                                <Link href="#products" className="hover:text-primary transition-colors">
+                                <Link href="/#products" className="hover:text-primary transition-colors">
                                     {t.header.nav.flagships}
-                                </Link>
-                            </li>
-                            <li>
-                                <Link href="#philosophy" className="hover:text-primary transition-colors">
-                                    {t.header.nav.philosophy}
                                 </Link>
                             </li>
                             <li>
@@ -54,7 +49,7 @@ export default function Footer() {
 
                     {/* Колонка 3: Контакты */}
                     <div className="flex flex-col space-y-4 text-sm">
-                        <h4 className="text-foreground font-bold uppercase tracking-widest text-sm mb-2">
+                        <h4 className="text-foreground font-mono font-bold uppercase tracking-widest text-sm mb-4 border-b border-border pb-2">
                             {t.footer.contactsTitle}
                         </h4>
                         <div className="flex items-start gap-3">
@@ -77,18 +72,24 @@ export default function Footer() {
                             <Clock className="w-5 h-5 text-stone-500 shrink-0" />
                             <span>Пн-Пт: 09:00 - 18:00</span>
                         </div>
+                        <div className="flex items-center gap-3">
+                            <MessageSquare className="w-5 h-5 text-stone-500 shrink-0" />
+                            <a href="https://wa.me/77001234567" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-primary font-bold">
+                                {t.footer.whatsappChat}
+                            </a>
+                        </div>
                     </div>
 
                     {/* Колонка 4: Соцсети */}
                     <div className="flex flex-col">
-                        <h4 className="text-foreground font-bold uppercase tracking-widest text-sm mb-6">
+                        <h4 className="text-foreground font-mono font-bold uppercase tracking-widest text-sm mb-6 border-b border-border pb-2">
                             {t.footer.socialTitle}
                         </h4>
                         <div className="flex gap-4">
-                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-border flex items-center justify-center hover:bg-primary/5 hover:border-primary hover:text-primary transition-all">
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-none border border-border flex items-center justify-center hover:bg-primary/10 hover:border-primary hover:text-primary transition-all">
                                 <Instagram className="w-5 h-5" />
                             </a>
-                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-border flex items-center justify-center hover:bg-primary/5 hover:border-primary hover:text-primary transition-all font-bold">
+                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-none border border-border flex items-center justify-center hover:bg-primary/10 hover:border-primary hover:text-primary transition-all font-mono font-bold">
                                 TT
                             </a>
                         </div>

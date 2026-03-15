@@ -8,7 +8,7 @@ import { useI18n } from "@/i18n/I18nProvider";
 export default function Header() {
     const { t } = useI18n();
     return (
-        <header className="fixed top-0 left-0 w-full z-50 border-b border-foreground/10 bg-background/70 backdrop-blur-md transition-all duration-300">
+        <header className="fixed top-0 left-0 w-full z-50 border-b border-border bg-background/90 backdrop-blur-md transition-all duration-300">
             <div className="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
 
                 {/* Левая часть (Логотип и тех-данные) */}
@@ -24,7 +24,7 @@ export default function Header() {
                         <path d="M50 44C54 44 56 46 56 50C56 54 54 56 50 56C46 56 44 54 44 50C44 46 46 44 50 44Z" stroke="currentColor" strokeWidth="1.5" />
                     </svg>
                     <div className="flex flex-col">
-                        <div className="text-xl md:text-2xl font-black tracking-wide text-foreground uppercase leading-none">
+                        <div className="text-xl md:text-2xl font-mono font-bold tracking-tight text-foreground uppercase leading-none">
                             {t.header.brand}
                         </div>
                         <div className="font-mono text-[10px] text-stone-500 tracking-[0.2em] uppercase mt-1">
@@ -37,7 +37,7 @@ export default function Header() {
                 <nav className="hidden lg:block absolute left-1/2 -translate-x-1/2">
                     <ul className="flex items-center gap-10">
                         <li>
-                            <Link href="/" className="text-xs font-semibold tracking-[0.2em] uppercase text-foreground/80 hover:text-primary transition-colors">
+                            <Link href="/catalog" className="text-xs font-semibold tracking-[0.2em] uppercase text-foreground/80 hover:text-primary transition-colors">
                                 {t.header.nav.flagships}
                             </Link>
                         </li>
@@ -47,12 +47,7 @@ export default function Header() {
                             </Link>
                         </li>
                         <li>
-                            <Link href="#philosophy" className="text-xs font-semibold tracking-[0.2em] uppercase text-foreground/80 hover:text-primary transition-colors">
-                                {t.header.nav.philosophy}
-                            </Link>
-                        </li>
-                        <li>
-                            <Link href="#contacts" className="text-xs font-semibold tracking-[0.2em] uppercase text-foreground/80 hover:text-primary transition-colors">
+                            <Link href="/contacts" className="text-xs font-semibold tracking-[0.2em] uppercase text-foreground/80 hover:text-primary transition-colors">
                                 {t.header.nav.contacts}
                             </Link>
                         </li>
@@ -62,8 +57,8 @@ export default function Header() {
                 {/* Правая часть (CTA, Языковые настройки и Тема) */}
                 <div className="flex items-center gap-3 md:gap-4">
                     <Link
-                        href="#products"
-                        className="hidden md:inline-flex text-primary px-4 py-1.5 text-xs tracking-widest uppercase hover:underline underline-offset-4 transition-all duration-300"
+                        href="/order-hub"
+                        className="hidden md:inline-flex border border-border text-primary px-6 py-2 text-xs font-mono uppercase hover:bg-primary hover:text-background transition-all duration-300"
                     >
                         {t.header.cta}
                     </Link>

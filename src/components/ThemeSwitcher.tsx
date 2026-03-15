@@ -2,7 +2,7 @@
 
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
-import { Moon, Sun } from "lucide-react";
+import { Moon, Sun, TreePine } from "lucide-react";
 
 export default function ThemeSwitcher() {
     const [mounted, setMounted] = useState(false);
@@ -19,19 +19,41 @@ export default function ThemeSwitcher() {
 
     const currentTheme = theme === 'system' ? 'dark' : theme;
 
-    const toggleTheme = () => {
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        console.log('Current theme:', currentTheme, '-> Switching to:', newTheme);
-        setTheme(newTheme);
+    const cycleTheme = () => {
+        if (currentTheme === 'dark') {
+            setTheme('light');
+        } else if (currentTheme === 'light') {
+            setTheme('brand');
+        } else {
+            setTheme('dark');
+        }
+    };
+
+    const getTitle = () => {
+        switch (currentTheme) {
+            case 'dark': return 'Светлая тема';
+            case 'light': return 'Фирменная тема';
+            case 'brand': return 'Тёмная тема';
+            default: return 'Сменить тему';
+        }
+    };
+
+    const getIcon = () => {
+        switch (currentTheme) {
+            case 'dark': return <Sun className="w-5 h-5" />;
+            case 'light': return <TreePine className="w-5 h-5" />;
+            case 'brand': return <Moon className="w-5 h-5" />;
+            default: return <Sun className="w-5 h-5" />;
+        }
     };
 
     return (
         <button
-            onClick={toggleTheme}
+            onClick={cycleTheme}
             className="w-10 h-10 flex items-center justify-center rounded-full bg-secondary hover:opacity-80 transition-all duration-300 text-primary border border-border"
-            title={currentTheme === 'dark' ? 'Включить светлую тему' : 'Включить темную тему'}
+            title={getTitle()}
         >
-            {currentTheme === 'dark' ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            {getIcon()}
         </button>
     );
 }

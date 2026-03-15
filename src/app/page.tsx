@@ -2,7 +2,6 @@ import Link from "next/link";
 import HeroSection from "@/components/HeroSection";
 import FounderSection from "@/components/FounderSection";
 import PhilosophySection from "@/components/PhilosophySection";
-import ProductsSection from "@/components/ProductsSection";
 import ProcessSection from "@/components/ProcessSection";
 import FAQSection from "@/components/FAQSection";
 import Footer from "@/components/Footer";
@@ -18,7 +17,6 @@ export default function Home() {
         <HeroSection />
         <FounderSection />
         <PhilosophySection />
-        <ProductsSection />
         <ProcessSection />
         <FAQSection />
       </main>

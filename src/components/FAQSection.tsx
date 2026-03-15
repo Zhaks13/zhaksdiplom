@@ -16,7 +16,7 @@ export default function FAQSection() {
     const faqs = t.faq.questions;
 
     return (
-        <section className="py-32 lg:py-48 px-6 bg-background text-foreground transition-colors duration-500 border-t border-border">
+        <section className="gradient-section-alt py-32 lg:py-48 px-6 bg-background text-foreground transition-colors duration-500 border-t border-border">
             <div className="max-w-4xl mx-auto w-full">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -25,7 +25,7 @@ export default function FAQSection() {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="mb-24 lg:mb-32"
                 >
-                    <h2 className="text-3xl md:text-5xl lg:text-5xl font-black uppercase tracking-wide text-foreground">
+                    <h2 className="text-3xl md:text-5xl lg:text-5xl font-sans font-light uppercase tracking-wide text-foreground">
                         {t.faq.title} <span className="text-primary">{t.faq.titleHighlight}</span>
                     </h2>
                 </motion.div>
@@ -46,7 +46,7 @@ export default function FAQSection() {
                                     onClick={() => toggleOpen(index)}
                                     className="w-full flex justify-between items-center py-6 text-left group transition-colors"
                                 >
-                                    <h3 className="text-lg md:text-xl font-bold uppercase tracking-wide text-foreground group-hover:text-primary transition-colors">
+                                    <h3 className="text-lg md:text-xl font-sans font-light uppercase tracking-wide text-foreground group-hover:text-primary transition-colors">
                                         {faq.q}
                                     </h3>
                                     <div className="text-stone-400 group-hover:text-primary ml-4 shrink-0 transition-colors">
