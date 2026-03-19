@@ -25,14 +25,14 @@ export default function PhilosophySection() {
 
 
     return (
-        <section className="gradient-section py-32 lg:py-48 px-6 bg-background text-foreground transition-colors duration-500 border-t border-border">
+        <section className="gradient-section py-16 lg:py-24 px-6 bg-background text-foreground transition-colors duration-500 border-t border-border">
             <div className="max-w-6xl mx-auto w-full">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
-                    className="text-center mb-24 lg:mb-32"
+                    className="text-center mb-12 lg:mb-16"
                 >
                     <h2 className="text-4xl md:text-5xl lg:text-6xl font-mono font-bold uppercase tracking-tight leading-tight text-foreground">
                         {t.philosophy.title} <span className="text-primary">{t.philosophy.titleHighlight}</span>

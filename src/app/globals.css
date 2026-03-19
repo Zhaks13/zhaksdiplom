@@ -1,12 +1,15 @@
 @import "tailwindcss";
 
+/* ═══════════════════════════════════════════
+   Светлая тема — высокий контраст (WCAG AA)
+   ═══════════════════════════════════════════ */
 :root,
 .light {
-  --background: #EAEAEA;
-  --foreground: #1E1E1E;
-  --primary: #E6D5B8;
-  --border: #CCCCCC;
-  --secondary: #D4D4D4;
+  --background: #FFFFFF;
+  --foreground: #111111;
+  --primary: #8B6914;
+  --border: #D1D1D1;
+  --secondary: #F2F2F2;
 }
 
 @theme inline {
@@ -38,12 +41,48 @@
   --secondary: #0B2B26;
 }
 
+/* ═══════════════════════════════════════════
+   Глобальный user-select: none + cursor
+   ═══════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Разрешаем выделение только в полях ввода */
+input,
+textarea,
+select,
+[contenteditable="true"] {
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
+}
+
+input[type="number"],
+input[type="submit"],
+input[type="button"],
+input[type="reset"],
+input[type="checkbox"],
+input[type="radio"] {
+  cursor: pointer;
+}
+
+a,
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-roboto), sans-serif;
   line-height: 1.6;
   font-weight: 300;
+  cursor: default;
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 500ms;
@@ -58,6 +97,45 @@ h6 {
   font-family: var(--font-roboto), sans-serif;
   font-weight: 300;
   letter-spacing: normal;
+}
+
+/* ═══════════════════════════════════════════
+   Светлая тема — переопределение text-stone-*
+   ═══════════════════════════════════════════ */
+
+/* В светлой теме делаем серый текст более тёмным и читаемым */
+.light .text-stone-500 {
+  color: #444444 !important;
+}
+
+.light .text-stone-400 {
+  color: #555555 !important;
+}
+
+.light .text-stone-300 {
+  color: #555555 !important;
+}
+
+.light .text-stone-600 {
+  color: #333333 !important;
+}
+
+/* Светлая тема — градиентные карточки */
+.light .gradient-card {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.01)) !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Светлая тема — кнопка с градиентом */
+.light .gradient-btn {
+  background: linear-gradient(135deg, #8B6914, #6B5010) !important;
+  border: 1px solid rgba(139, 105, 20, 0.3) !important;
+  color: #FFFFFF !important;
+}
+
+.light .gradient-btn:hover {
+  background: linear-gradient(135deg, #A07A18, #8B6914) !important;
+  box-shadow: 0 8px 30px rgba(139, 105, 20, 0.25) !important;
 }
 
 /* ═══════════════════════════════════════════
@@ -155,7 +233,7 @@ h6 {
 }
 
 /* ═══════════════════════════════════════════
-   Кастомный скроллбар — Editor-Style Dark
+   Кастомный скроллбар — Theme-aware
    ═══════════════════════════════════════════ */
 
 @layer base {
@@ -167,12 +245,23 @@ h6 {
     scrollbar-color: #5c5040 #0e0e0e !important;
   }
 
+  .light html,
+  .light body {
+    scrollbar-color: #b8a88a #f0f0f0 !important;
+  }
+
   /* Все скроллируемые контейнеры (Firefox) */
   *,
   *::before,
   *::after {
     scrollbar-width: thin;
     scrollbar-color: #5c5040 #0e0e0e;
+  }
+
+  .light *,
+  .light *::before,
+  .light *::after {
+    scrollbar-color: #b8a88a #f0f0f0;
   }
 
   /* WebKit (Chrome, Edge, Safari) */
@@ -200,5 +289,42 @@ h6 {
 
   ::-webkit-scrollbar-corner {
     background: #0e0e0e !important;
+  }
+
+  /* Светлый скроллбар для light темы */
+  .light ::-webkit-scrollbar-track {
+    background: #f0f0f0 !important;
+  }
+
+  .light ::-webkit-scrollbar-thumb {
+    background: #b8a88a !important;
+  }
+
+  .light ::-webkit-scrollbar-thumb:hover {
+    background: #9a8a6e !important;
+  }
+
+  .light ::-webkit-scrollbar-corner {
+    background: #f0f0f0 !important;
+  }
+}
+
+/* ═══════════════════════════════════════════
+   Адаптивность — Laptop Media Queries
+   ═══════════════════════════════════════════ */
+
+@media (max-width: 1400px) {
+
+  /* Уменьшаем вертикальные отступы секций */
+  section {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  section {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
   }
 }

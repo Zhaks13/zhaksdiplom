@@ -332,9 +332,9 @@ export default function ProductsSection() {
     };
 
     return (
-        <section id="products" className="py-32 lg:py-48 px-6 bg-background text-foreground transition-colors duration-500 min-h-screen border-t border-border">
+        <section id="products" className="py-16 lg:py-24 px-6 bg-background text-foreground transition-colors duration-500 min-h-screen border-t border-border">
             <div className="max-w-6xl mx-auto w-full">
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-sans font-light uppercase tracking-wide text-center mb-24 lg:mb-32">
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-sans font-light uppercase tracking-wide text-center mb-12 lg:mb-16">
                     {t.header.nav.flagships}
                 </h2>
 
@@ -392,11 +392,11 @@ export default function ProductsSection() {
 
             {/* Quick View Modal */}
             {selectedProduct && (
-                <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 md:p-8 lg:p-12" data-lenis-prevent="true">
+                <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-2 md:p-4 lg:p-8" data-lenis-prevent="true">
                     {/* Background overlay */}
                     <div className="absolute inset-0" onClick={handleCloseModal}></div>
 
-                    <div className="relative w-full max-w-6xl bg-[#1E1E1E] border border-neutral-700 shadow-2xl flex flex-col md:flex-row max-h-[90vh] overflow-hidden animate-in fade-in zoom-in-95 duration-300">
+                    <div className="relative w-full max-w-5xl bg-[#1E1E1E] border border-neutral-700 shadow-2xl flex flex-col md:flex-row max-h-[85vh] overflow-hidden animate-in fade-in zoom-in-95 duration-300">
                         {/* Навигация модалки */}
                         <div className="absolute top-4 right-4 z-[60] flex gap-2">
                             {isCheckout && !isSuccess && (
@@ -417,8 +417,8 @@ export default function ProductsSection() {
                         </div>
 
                         {/* Левая колонка - Галерея */}
-                        <div className="w-full md:w-1/2 flex flex-col p-4 md:p-6 border-b md:border-b-0 md:border-r border-neutral-700 bg-[#151515] overflow-y-auto" data-lenis-prevent="true">
-                            <div className="relative w-full aspect-square mb-6 border border-neutral-700 bg-neutral-900 overflow-hidden shrink-0 group">
+                        <div className="w-full md:w-1/2 flex flex-col p-3 md:p-4 border-b md:border-b-0 md:border-r border-neutral-700 bg-[#151515] overflow-y-auto" data-lenis-prevent="true">
+                            <div className="relative w-full aspect-square mb-4 border border-neutral-700 bg-neutral-900 overflow-hidden shrink-0 group">
                                 <Image
                                     src={activeImage}
                                     alt={selectedProduct.name}
@@ -451,7 +451,7 @@ export default function ProductsSection() {
                         </div>
 
                         {/* Правая колонка - Контент */}
-                        <div className="w-full md:w-1/2 flex flex-col p-4 md:p-10 overflow-y-auto" data-lenis-prevent="true">
+                        <div className="w-full md:w-1/2 flex flex-col p-4 md:p-6 overflow-y-auto" data-lenis-prevent="true">
 
                             {isSuccess ? (
                                 /* Экран успеха */
@@ -477,23 +477,23 @@ export default function ProductsSection() {
                             ) : isCheckout ? (
                                 /* Экран оформления заказа (Quick Checkout) */
                                 <div className="flex-grow flex flex-col h-full animate-in slide-in-from-right-4 duration-300">
-                                    <h3 className="text-2xl md:text-3xl font-mono font-bold uppercase tracking-widest mb-8 text-neutral-100 border-b border-neutral-800 pb-6">
+                                    <h3 className="text-xl md:text-2xl font-mono font-bold uppercase tracking-widest mb-6 text-neutral-100 border-b border-neutral-800 pb-4">
                                         ОФОРМЛЕНИЕ ЗАЯВКИ
                                     </h3>
 
-                                    <div className="bg-neutral-900/50 p-6 border border-neutral-800 mb-8 font-mono">
-                                        <div className="text-sm text-neutral-500 uppercase tracking-widest mb-4">Сводка заказа</div>
-                                        <div className="text-lg text-[#E6D5B8] mb-2">{selectedProduct.name}</div>
-                                        <ul className="text-sm text-neutral-400 space-y-2 mb-6">
+                                    <div className="bg-neutral-900/50 p-4 border border-neutral-800 mb-6 font-mono">
+                                        <div className="text-xs text-neutral-500 uppercase tracking-widest mb-3">Сводка заказа</div>
+                                        <div className="text-base text-[#E6D5B8] mb-2">{selectedProduct.name}</div>
+                                        <ul className="text-sm text-neutral-400 space-y-1 mb-4">
                                             <li><span className="text-neutral-600">Размер:</span> {selectedSize}</li>
                                             <li><span className="text-neutral-600">Цвет:</span> {selectedProduct.colors.find(c => c.id === activeSelections[selectedProduct.id].colorId)?.name}</li>
                                         </ul>
-                                        <div className="text-2xl text-white pt-4 border-t border-neutral-800 uppercase">
+                                        <div className="text-xl text-white pt-3 border-t border-neutral-800 uppercase">
                                             Итого: {calculatePrice(selectedProduct.basePrice, selectedSize).toLocaleString("ru-RU")} ₸
                                         </div>
                                     </div>
 
-                                    <form className="space-y-6 flex-grow" onSubmit={handleCheckoutSubmit}>
+                                    <form className="space-y-4 flex-grow" onSubmit={handleCheckoutSubmit}>
                                         <div className="flex flex-col gap-2">
                                             <label className="text-xs font-mono text-neutral-500 uppercase tracking-widest">Ваше имя</label>
                                             <input
@@ -594,7 +594,7 @@ export default function ProductsSection() {
                                             />
                                         </div>
 
-                                        <div className="pt-8 mt-auto flex flex-col gap-4">
+                                        <div className="pt-4 mt-auto flex flex-col gap-3">
                                             <button
                                                 type="submit"
                                                 className="w-full max-w-full box-border bg-[#E6D5B8] text-black border-2 border-[#E6D5B8] hover:bg-transparent hover:text-[#E6D5B8] px-4 py-4 font-mono text-sm md:text-base uppercase tracking-widest font-bold transition-colors shadow-[0_0_20px_rgba(230,213,184,0.15)] flex items-center justify-center text-center"
@@ -614,12 +614,12 @@ export default function ProductsSection() {
                             ) : (
                                 /* Стандартный экран товара (Product Details) */
                                 <>
-                                    <div className="flex-grow space-y-8">
+                                    <div className="flex-grow space-y-6">
                                         <div>
-                                            <h3 className="text-3xl md:text-4xl font-mono font-bold uppercase tracking-widest mb-6 text-neutral-100 drop-shadow-md">
+                                            <h3 className="text-2xl md:text-3xl font-mono font-bold uppercase tracking-widest mb-4 text-neutral-100 drop-shadow-md">
                                                 {selectedProduct.name}
                                             </h3>
-                                            <p className="text-[#E6D5B8] font-sans text-sm md:text-base leading-relaxed mb-6 tracking-wide">
+                                            <p className="text-[#E6D5B8] font-sans text-sm leading-relaxed mb-4 tracking-wide">
                                                 Эксклюзивная ручная работа. Каждое изделие создается индивидуально в нашем цеху из отборного массива и премиальной смолы с неповторимым рисунком.
                                             </p>
                                             <p className="text-neutral-400 font-mono text-sm leading-relaxed">
@@ -627,7 +627,7 @@ export default function ProductsSection() {
                                             </p>
                                         </div>
 
-                                        <div className="space-y-8 pt-8 border-t border-neutral-800">
+                                        <div className="space-y-6 pt-6 border-t border-neutral-800">
                                             {/* ГАБАРИТЫ */}
                                             <div>
                                                 <div className="text-xs font-mono text-neutral-500 uppercase tracking-widest mb-4">
@@ -684,7 +684,7 @@ export default function ProductsSection() {
                                     </div>
 
                                     {/* Цена и Кнопки CTA */}
-                                    <div className="mt-10 border border-neutral-700 p-6 md:p-8 flex flex-col gap-6 bg-[#1A1A1A] relative overflow-hidden">
+                                    <div className="mt-6 border border-neutral-700 p-4 md:p-6 flex flex-col gap-4 bg-[#1A1A1A] relative overflow-hidden">
                                         {/* Декоративные метки реза */}
                                         <div className="absolute top-0 left-0 w-2 h-2 border-t border-l border-[#E6D5B8]"></div>
                                         <div className="absolute top-0 right-0 w-2 h-2 border-t border-r border-[#E6D5B8]"></div>
@@ -692,14 +692,14 @@ export default function ProductsSection() {
                                         <div className="absolute bottom-0 right-0 w-2 h-2 border-b border-r border-[#E6D5B8]"></div>
 
                                         <div className="flex flex-col">
-                                            <span className="text-xs font-mono text-[#E6D5B8]/60 uppercase tracking-widest mb-2">
+                                            <span className="text-xs font-mono text-[#E6D5B8]/60 uppercase tracking-widest mb-1">
                                                 ИТОГОВАЯ СТОИМОСТЬ
                                             </span>
-                                            <div className="text-4xl md:text-5xl font-mono font-bold text-[#E6D5B8] uppercase tracking-tighter">
+                                            <div className="text-3xl md:text-4xl font-mono font-bold text-[#E6D5B8] uppercase tracking-tighter">
                                                 {calculatePrice(selectedProduct.basePrice, selectedSize).toLocaleString("ru-RU")} ₸
                                             </div>
                                         </div>
-                                        <div className="flex flex-col gap-4 mt-6">
+                                        <div className="flex flex-col gap-3 mt-4">
                                             <button
                                                 onClick={() => setIsCheckout(true)}
                                                 className="w-full max-w-full box-border bg-[#E6D5B8] text-black border-2 border-[#E6D5B8] hover:bg-transparent hover:text-[#E6D5B8] px-4 py-4 font-mono text-sm md:text-base uppercase tracking-widest font-bold transition-colors shadow-[0_0_20px_rgba(230,213,184,0.15)] flex items-center justify-center text-center"

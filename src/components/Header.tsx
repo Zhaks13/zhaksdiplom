@@ -12,7 +12,7 @@ export default function Header() {
             <div className="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
 
                 {/* Левая часть (Логотип и тех-данные) */}
-                <Link href="/" className="flex items-center gap-4 hover:opacity-80 transition-opacity group">
+                <Link href="/" className="flex items-center gap-4 hover:opacity-80 transition-opacity group select-none cursor-default" style={{ userSelect: 'none', WebkitUserSelect: 'none' }}>
                     <svg
                         className="w-10 h-10 text-primary transition-colors duration-500"
                         viewBox="0 0 100 100"

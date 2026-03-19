@@ -57,7 +57,7 @@ export default function ProcessSection() {
     ];
 
     return (
-        <section className="gradient-section py-32 lg:py-48 px-6 bg-secondary/10 border-y border-foreground/5 text-foreground transition-colors duration-500 overflow-hidden relative">
+        <section id="process" className="gradient-section py-16 lg:py-24 px-6 bg-secondary/10 border-y border-foreground/5 text-foreground transition-colors duration-500 overflow-hidden relative">
 
             <div className="max-w-6xl mx-auto w-full relative z-10">
                 <motion.div
@@ -65,7 +65,7 @@ export default function ProcessSection() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
-                    className="mb-24 lg:mb-32"
+                    className="mb-12 lg:mb-16"
                 >
                     <h2 className="text-4xl md:text-5xl lg:text-6xl font-sans font-light uppercase tracking-wide text-foreground mb-4">
                         {t.process.title} <span className="text-primary">{t.process.titleHighlight}</span>
@@ -135,7 +135,7 @@ export default function ProcessSection() {
                             animate={{ opacity: 1, scale: 1, y: 0 }}
                             exit={{ opacity: 0, scale: 0.95, y: 20 }}
                             transition={{ duration: 0.3, ease: "easeOut" }}
-                            className="relative w-full max-w-3xl bg-secondary border-2 border-border p-8 md:p-12 shadow-[0_0_50px_rgba(255,107,0,0.1)] z-10"
+                            className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-secondary border-2 border-border p-6 md:p-10 shadow-[0_0_50px_rgba(255,107,0,0.1)] z-10"
                         >
                             {/* Индустриальные углы */}
                             <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-primary -translate-x-1/2 -translate-y-1/2 bg-background z-10"></div>

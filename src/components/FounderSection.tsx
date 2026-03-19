@@ -6,7 +6,7 @@ import { useI18n } from "@/i18n/I18nProvider";
 export default function FounderSection() {
     const { t } = useI18n();
     return (
-        <section className="gradient-section-alt py-32 lg:py-48 px-6 bg-background text-foreground transition-colors duration-500 overflow-hidden relative">
+        <section id="about" className="gradient-section-alt py-16 lg:py-24 px-6 bg-background text-foreground transition-colors duration-500 overflow-hidden relative">
 
             <div className="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
 
